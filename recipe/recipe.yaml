@@ -68,7 +68,6 @@ outputs:
       name: libxgboost
     build:
       string: ${{ string_prefix }}_h${{ PKG_HASH }}_${{ PKG_BUILDNUM }}
-      activate_in_script: true
       script:
         file: ${{ "install-libxgboost.sh" if not win else "install-win-wrapper.bat" }}
     requirements:
