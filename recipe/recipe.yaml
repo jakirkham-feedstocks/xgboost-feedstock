@@ -188,9 +188,6 @@ outputs:
             - xgboost
           pip_check: false
           python_version: ${{ python_min }}
-      - requirements:
-          run:
-            - python ${{ python_min }}
   - package:
       name: r-xgboost
     build:
