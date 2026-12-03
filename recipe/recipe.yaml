@@ -5,7 +5,8 @@ context:
   build_number: 1
   python_min: "3.11"
   posix: "'m2-' if win else ''"
-  string_prefix: {{ "cuda" ~ (cuda_compiler_version | replace('.', '')) if (cuda_compiler_version or "None") != "None" else "cpu" }}
+  string_prefix: ""
+  #string_prefix: {{ "cuda" ~ (cuda_compiler_version | replace('.', '')) if (cuda_compiler_version or "None") != "None" else "cpu" }}
 
 recipe:
   name: xgboost-split
